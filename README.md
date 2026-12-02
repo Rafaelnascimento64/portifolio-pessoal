@@ -1,3 +1,12 @@
-Projeto criado com intuito de treino nas areas de html e css,
-os objetivos da pagina são mostrar um pouco sobre mim, minhas habilidades e minhas redes sociais.
-publico alvo são os avaliadores do Projeto.
+# portfolio-rafael
+
+Portfólio acadêmico desenvolvido para o curso de Desenvolvimento de Software Multiplataforma da Fatec Zona Leste.
+
+## Como rodar
+
+```bash
+npm install
+npm run dev
+```
+
+Build de produção: `npm run build` (gera a pasta `dist`).
